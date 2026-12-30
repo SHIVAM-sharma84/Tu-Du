@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+body{
+    background-color: darkgrey;
+}
+
+
+@import "tailwindcss";
+
+@theme {
+  --animate-border-cycle: border-cycle 6s ease-in-out infinite;
+
+  @keyframes border-cycle {
+    0%, 100% {
+
+      border-color: #789568; /* green-500 */
+    }
+    33% {
+      border-color: #86efac; /* green-300 */
+    }
+    66% {
+      border-color: #22d3ee; /* cyan-400 */
+    }
+  }
+}
+
+
+.rotate-in {
+  animation: rotateIn 0.6s ease-out forwards;
+}
+
+@keyframes rotateIn {
+  0% {
+    opacity: 0;
+    transform: rotate(-90deg) scale(0.8);
+  }
+  100% {
+    opacity: 1;
+    transform: rotate(0deg) scale(1);
+  }
+}
+
+.swing-in {
+  transform-origin: top left; /* Rotates around the top-left corner */
+  animation: swingIn 0.7s ease-out forwards;
+}
+
+@keyframes swingIn {
+  0% {
+    opacity: 0;
+    transform: rotate(-45deg);
+  }
+  100% {
+    opacity: 1;
+    transform: rotate(-75deg);
+  }
+}
+
+
+/* bg-linear-to-l from-green-500 via-green-300 to-cyan-400 */
